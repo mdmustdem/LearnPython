@@ -1,0 +1,2 @@
+aparat id: 001 # YENİDEN yazar
+triage thresholds # ekler
